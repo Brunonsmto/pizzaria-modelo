@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forno D'Ouro | A Melhor Pizza da Cidade</title>
+    <style>
+        /* RESET E CONFIGURAÇÕES GERAIS */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #121212; color: #fff; line-height: 1.6; }
+        a { text-decoration: none; }
+        
+        /* BOTÃO WHATSAPP PULSANTE */
+        .btn-whatsapp {
+            background-color: #25D366; color: white; padding: 15px 30px; border-radius: 50px;
+            font-weight: bold; font-size: 1.1rem; display: inline-block; transition: transform 0.2s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); text-transform: uppercase;
+        }
+        .btn-whatsapp:hover { transform: scale(1.05); background-color: #1ebe57; }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover; background-position: center; height: 90vh;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+        }
+        header h1 { font-size: 3.5rem; color: #ffbf00; margin-bottom: 10px; text-shadow: 2px 2px 4px #000; }
+        header p { font-size: 1.5rem; margin-bottom: 30px; max-width: 600px; }
+
+        /* CARDÁPIO DESTAQUE */
+        .menu-section { padding: 60px 20px; text-align: center; }
+        .menu-section h2 { font-size: 2.5rem; margin-bottom: 40px; color: #ffbf00; }
+        .cards-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+        
+        .card {
+            background: #1e1e1e; border-radius: 15px; overflow: hidden; width: 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3); transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 20px; }
+        .card h3 { color: #ffbf00; margin-bottom: 10px; }
+        .card .price { font-size: 1.5rem; font-weight: bold; display: block; margin: 15px 0; color: #fff; }
+
+        /* SOBRE */
+        .about { background-color: #1a1a1a; padding: 60px 20px; text-align: center; }
+        .features { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; margin-top: 30px; }
+        .feature-item { max-width: 250px; }
+        .feature-item h3 { color: #ffbf00; margin-bottom: 10px; }
+
+        /* FOOTER */
+        footer { background-color: #000; padding: 40px 20px; text-align: center; border-top: 3px solid #ffbf00; }
+        footer p { color: #888; margin-bottom: 10px; }
+        
+        /* RESPONSIVO MOBILE */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.5rem; }
+            header p { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Forno D'Ouro</h1>
+        <p>A verdadeira pizza italiana, direto do forno a lenha para a sua casa em minutos.</p>
+        <a href="#" class="btn-whatsapp">🍕 Fazer Pedido no WhatsApp</a>
+    </header>
+
+    <section class="menu-section">
+        <h2>As Mais Pedidas</h2>
+        <div class="cards-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pizza Calabresa">
+                <div class="card-content">
+                    <h3>Calabresa Especial</h3>
+                    <p>Mussarela, calabresa artesanal, cebola roxa e orégano fresco.</p>
+                    <span class="price">R$ 49,90</span>
+                    <a href="#" style="color: #ffbf00; font-weight: bold;">Peça agora ></a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pizza Pepperoni">
+                <div class="card-content">
+                    <h3>Pepperoni Lover</h3>
+                    <p>Molho de tomate especial, dupla camada de queijo e muito pepperoni.</p>
+                    <span class="price">R$ 54,90</span>
+                    <a href="#" style="color: #ffbf00; font-weight: bold;">Peça agora ></a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pizza Marguerita">
+                <div class="card-content">
+                    <h3>Marguerita Premium</h3>
+                    <p>Tomates selecionados, manjericão fresco e mussarela de búfala.</p>
+                    <span class="price">R$ 45,90</span>
+                    <a href="#" style="color: #ffbf00; font-weight: bold;">Peça agora ></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>Por que escolher a Forno D'Ouro?</h2>
+        <div class="features">
+            <div class="feature-item">
+                <h3>🚀 Entrega Rápida</h3>
+                <p>Chega quentinha na sua casa em até 40 minutos.</p>
+            </div>
+            <div class="feature-item">
+                <h3>🔥 Forno a Lenha</h3>
+                <p>Sabor defumado tradicional que você não encontra em fornos elétricos.</p>
+            </div>
+            <div class="feature-item">
+                <h3>🧀 Ingredientes Frescos</h3>
+                <p>Massa artesanal feita todos os dias com farinha importada.</p>
+            </div>
+        </div>
+        <br><br>
+        <a href="#" class="btn-whatsapp">📲 Ver Cardápio Completo</a>
+    </section>
+
+    <footer>
+        <p><strong>Forno D'Ouro Pizzaria</strong></p>
+        <p>📍 Rua Exemplo, 123 - Centro, Canoas/RS</p>
+        <p>🕒 Aberto todos os dias das 18h às 23:30h</p>
+        <br>
+        <p style="font-size: 0.8rem; opacity: 0.6;">Site desenvolvido por B.M. Soluções Digitais</p>
+    </footer>
+
+</body>
+</html>
